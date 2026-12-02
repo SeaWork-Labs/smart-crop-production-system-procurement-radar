@@ -1,0 +1,20 @@
+version: "1.0.0"
+display_name: "智慧种植系统招投标商机雷达"
+display_name_en: "Smart Crop Production System Procurement Radar"
+short_description: "查询智慧种植、农情监测、精准灌溉及环境控制系统商机"
+description: "查询智慧种植系统招采线索，按作物种植场景和感知决策控制闭环证据区分成套系统、待核验综合项目、配套服务与综合平台、单项工程、孤立设备及泛农业噪声；默认全国近30天第1页，分析默认近6个月有限样本。"
+default_prompt: "使用 $smart-crop-production-system-procurement-radar 查询智慧种植系统商机，并保留作物场景、监测对象、设备接入、决策控制、数据安全、金额及验收范围的核验状态。"
+examples_zh:
+  - "查全国近30天智慧种植系统项目，先看第1页。"
+  - "查陕西智慧果园、苗情监测和精准灌溉控制系统商机。"
+  - "分析近6个月智慧种植系统中标线索，说明作物、模块和金额口径。"
+examples_en:
+  - "Find nationwide smart crop production system opportunities from the past 30 days, starting with page one."
+  - "Find smart orchard, crop monitoring and precision irrigation control projects in Shaanxi."
+  - "Analyze six months of smart crop system awards and state crops, modules and amount bases."
+interface:
+  display_name: "智慧种植系统招投标商机雷达"
+  short_description: "查询智慧种植、农情监测、精准灌溉及环境控制系统商机"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $smart-crop-production-system-procurement-radar 查询智慧种植系统商机。"
